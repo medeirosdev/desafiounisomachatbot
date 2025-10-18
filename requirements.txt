@@ -1,0 +1,10 @@
+streamlit
+openai
+chromadb
+pdfplumber
+PyPDF2
+tiktoken
+python-dotenv
+pandas
+numpy
+pyinstaller
